@@ -178,7 +178,8 @@ table{border-collapse:collapse;width:100%}
 }
 
 /* ---------- compare table ---------- */
-.compare-wrap{overflow-x:auto;border-radius:var(--r-l);border:1px solid var(--line);background:#fff;box-shadow:var(--shadow-s)}
+.table-hint{display:none}
+.compare-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;border-radius:var(--r-l);border:1px solid var(--line);background:#fff;box-shadow:var(--shadow-s)}
 .compare{min-width:760px;font-size:14.6px}
 .compare th,.compare td{padding:17px 20px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line);line-height:1.6}
 .compare thead th{border-bottom:1px solid var(--line2);background:var(--soft2);padding-top:26px;padding-bottom:22px}
@@ -410,10 +411,11 @@ table{border-collapse:collapse;width:100%}
   .head-nav{display:none}
   .hero{padding:48px 0 40px}
   .hero-inner{grid-template-columns:1fr;gap:36px}
-  .hero-visual{order:-1;max-width:520px;margin:0 auto;width:100%}
+  .hero-visual{max-width:400px;margin:8px auto 0;width:100%}
   .hero-chip{position:static;transform:none;margin:14px auto 0;display:flex;justify-content:center;width:max-content;max-width:100%;font-size:11.8px}
   .prod-head,.split,.contact-inner,.foot-inner,.compare-note{grid-template-columns:1fr}
   .compare-note{flex-direction:column;align-items:flex-start;gap:14px}
+  .table-hint{display:block;font-size:12.4px;color:var(--muted);margin:0 0 10px}
   .prod-head{gap:32px}
   .prod-art{order:-1;max-width:420px}
   .specs{grid-template-columns:repeat(2,1fr)}
