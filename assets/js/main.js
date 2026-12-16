@@ -47,10 +47,13 @@
     document.body.style.overflow = "";
     if (lastFocus && lastFocus.focus) lastFocus.focus();
   }
-  $$("[data-modal-open]").forEach(function (btn) {
-    btn.addEventListener("click", function () { openModal(btn.getAttribute("data-modal-open")); });
+  /* 다국어 전환으로 문장이 다시 그려져도 동작하도록 문서 단위 위임으로 처리한다. */
+  document.addEventListener("click", function (e) {
+    var opener = e.target.closest && e.target.closest("[data-modal-open]");
+    if (opener) { openModal(opener.getAttribute("data-modal-open")); return; }
+    var closer = e.target.closest && e.target.closest("[data-close]");
+    if (closer) closeModal();
   });
-  $$("[data-close]").forEach(function (el) { el.addEventListener("click", closeModal); });
   document.addEventListener("keydown", function (e) {
     if (e.key === "Escape" && modal && !modal.hidden) closeModal();
   });
