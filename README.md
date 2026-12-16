@@ -26,3 +26,5 @@ GitHub Pages로 배포된다: https://bora.ai.kr/
 ## 수정 시
 - 금액·사양은 제조사 공식 카탈로그 기준. 변경 시 `index.html`·`docs/*`·`llms.txt`를 함께 고친다.
 - 공개 페이지에는 전화번호·카카오톡 문의를 넣지 않는다(이메일·폼만).
+
+커스텀 도메인: `bora.ai.kr` (저장소 루트 `CNAME`, 가비아 DNS — A `@` 4개 + `www` CNAME → `ecoceo32-coder.github.io.`)
