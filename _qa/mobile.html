@@ -14,15 +14,23 @@
 </head>
 <body>
   <div class="col"><span class="cap">A · HERO</span><iframe id="f-top" src="../index.html" title="hero"></iframe></div>
-  <div class="col"><span class="cap">B · 비교표</span><iframe id="f-compare" src="../index.html#compare" data-anchor="compare" title="compare"></iframe></div>
-  <div class="col"><span class="cap">C · 상담 폼</span><iframe id="f-contact" src="../index.html#contact" data-anchor="contact" title="contact"></iframe></div>
-  <div class="col"><span class="cap">D · FAQ</span><iframe id="f-faq" src="../index.html#faq" data-anchor="faq" title="faq"></iframe></div>
+  <div class="col"><span class="cap">B · 비교표</span><iframe id="f-compare" src="../index.html" data-anchor="compare" title="compare"></iframe></div>
+  <div class="col"><span class="cap">C · 상담 폼</span><iframe id="f-contact" src="../index.html" data-anchor="contact" title="contact"></iframe></div>
+  <div class="col"><span class="cap">D · FAQ</span><iframe id="f-faq" src="../index.html" data-anchor="faq" title="faq"></iframe></div>
 <script>
+  function jump(f) {
+    var el = f.contentWindow.document.getElementById(f.dataset.anchor);
+    if (!el) return;
+    var y = el.getBoundingClientRect().top + f.contentWindow.scrollY - 8;
+    f.contentWindow.scrollTo({top: y, behavior: 'auto'});
+  }
   document.querySelectorAll('iframe[data-anchor]').forEach(function (f) {
     f.addEventListener('load', function () {
       try {
-        var el = f.contentWindow.document.getElementById(f.dataset.anchor);
-        if (el) el.scrollIntoView();
+        jump(f);
+        setTimeout(function () { jump(f); }, 400);
+        setTimeout(function () { jump(f); }, 1200);
+        setTimeout(function () { jump(f); }, 2200);
       } catch (e) {}
     });
   });
