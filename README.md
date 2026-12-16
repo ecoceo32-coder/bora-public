@@ -1,7 +1,7 @@
 # BORA 공공조달 도입 안내 (bora-public)
 
 조달청 혁신제품·중기부 시범구매제품 BORA 2종(XR BORA, 플레이 보라)의 공공기관 도입 안내 사이트.
-GitHub Pages로 배포된다: https://ecoceo32-coder.github.io/bora-public/
+GitHub Pages로 배포된다: https://ecoceo32-coder.github.io/bible-galaga/bora/
 
 ## 구조
 - `index.html` — 단일 페이지(도입 혜택·제품 비교·제품 상세·공공조달 절차·운영·사례·FAQ·상담 폼)

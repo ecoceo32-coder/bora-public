@@ -12,15 +12,15 @@
 - 운영: 본사 관제센터 원격 모니터링·콘텐츠 배포, 연 2회 정기점검.
 
 ## 페이지
-- [도입 안내 홈](https://ecoceo32-coder.github.io/bora-public/): 제품 비교표, 공공조달 절차, 예산 참고, FAQ, 1분 상담 폼
-- [XR BORA 규격 요약](https://ecoceo32-coder.github.io/bora-public/docs/bora-xr-bora-spec.html)
-- [수의계약·시범구매 절차 안내](https://ecoceo32-coder.github.io/bora-public/docs/bora-procurement-guide.html)
-- [플레이 보라 제안 요약](https://ecoceo32-coder.github.io/bora-public/docs/bora-play-bora-proposal.html)
+- [도입 안내 홈](https://ecoceo32-coder.github.io/bible-galaga/bora/): 제품 비교표, 공공조달 절차, 예산 참고, FAQ, 1분 상담 폼
+- [XR BORA 규격 요약](https://ecoceo32-coder.github.io/bible-galaga/bora/docs/bora-xr-bora-spec.html)
+- [수의계약·시범구매 절차 안내](https://ecoceo32-coder.github.io/bible-galaga/bora/docs/bora-procurement-guide.html)
+- [플레이 보라 제안 요약](https://ecoceo32-coder.github.io/bible-galaga/bora/docs/bora-play-bora-proposal.html)
 
 ## 문의
 - 이메일: ecoceo32@gmail.com (전화 문의는 받지 않습니다)
 - 명의·제조사: (주)오썸피아
-- 상담 폼: https://ecoceo32-coder.github.io/bora-public/#contact
+- 상담 폼: https://ecoceo32-coder.github.io/bible-galaga/bora/#contact
 
 ## 주의
 - 계약 한도·절차·평가 지표는 기관의 계약 규정과 예산 편성 지침에 따라 달라질 수 있다. 확정 금액과 사양은 견적서·규격서로 안내한다.
