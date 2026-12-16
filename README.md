@@ -9,12 +9,19 @@ GitHub Pages로 배포된다: https://ecoceo32-coder.github.io/bora-public/
 - `docs/*.html` — 규격 요약 / 절차 안내 / 제안 요약(브라우저에서 PDF 저장용)
 - `assets/css/style.css` — 디자인 시스템 (화이트·보라 #5B35F5 라디얼 글로우·Pretendard·필 버튼·번호 그리드)
 - `assets/js/intake.js` — 홈페이지 공용 Google Apps Script 접수 헬퍼
+- `assets/img/photos/*.webp` — 히어로 사진 3장, 설치 사례 사진 12장, 전국 설치 지도 (모두 로컬 저장·최적화)
+- `assets/js/i18n.js` + `assets/i18n/{en,ja,zh,vi,id}.json` — 한국어 원문은 HTML, 나머지 5개 언어는 사전으로 전환 (`?lang=`, localStorage 기억)
 - `assets/js/main.js` — 폼 전송·모달·등장 애니메이션
 - `robots.txt` / `sitemap.xml` / `llms.txt` — 검색·AI 크롤러 대응
 
 ## 상담 폼
 - 공용 웹앱: GCP `homepage-intake` (site 값 `BORA 공공조달`, form 값 `도입·수의계약 상담`)
 - 접수는 통합 시트 `홈페이지_통합_접수_DB`에 적립되고, 관리자·신청자에게 한글 확인 메일이 발송된다.
+
+## 다국어
+- 문구를 고치면 `data-i18n` 키에 해당하는 문장을 `assets/i18n/*.json` 5개 언어에서 함께 고친다.
+- 새 문구는 HTML에 `data-i18n="kNNN"`(문장), `data-i18n-alt`(이미지 대체텍스트), `data-i18n-ph`(입력 안내), `data-i18n-aria`(접근성 이름)로 표시하고 각 사전에 같은 키를 넣는다.
+- 사전에 키가 없으면 한국어 원문이 그대로 나온다.
 
 ## 수정 시
 - 금액·사양은 제조사 공식 카탈로그 기준. 변경 시 `index.html`·`docs/*`·`llms.txt`를 함께 고친다.
