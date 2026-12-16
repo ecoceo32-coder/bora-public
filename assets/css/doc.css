@@ -1,0 +1,40 @@
+/* 자료(PDF)용 문서 스타일 — A4 인쇄 기준 */
+@page { size: A4; margin: 16mm 15mm 14mm; }
+
+:root{
+  --ink:#111019; --ink2:#3A3748; --muted:#6C6A7A;
+  --line:#E7E3F3; --purple:#5B35F5; --soft:#F6F4FE;
+}
+*{box-sizing:border-box}
+body{
+  margin:0; background:#fff; color:var(--ink);
+  font-family:"Pretendard Variable",Pretendard,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+  font-size:10.4pt; line-height:1.62; letter-spacing:-0.01em;
+  padding:28px 32px 60px; max-width:860px; margin:0 auto;
+}
+h1,h2,h3{margin:0;letter-spacing:-0.03em;line-height:1.28}
+h1{font-size:21pt;font-weight:800}
+h2{font-size:12.4pt;font-weight:800;margin:22px 0 8px;padding-bottom:6px;border-bottom:1.4px solid var(--purple);color:var(--purple)}
+h3{font-size:10.6pt;font-weight:800;margin:14px 0 4px}
+p{margin:0 0 8px}
+ul,ol{margin:0 0 10px;padding-left:16px}
+li{margin-bottom:3px}
+table{width:100%;border-collapse:collapse;font-size:9.4pt;margin:6px 0 12px}
+th,td{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+th{background:var(--soft);font-weight:700;width:26%}
+.head{display:flex;justify-content:space-between;align-items:flex-start;gap:20px;border-bottom:2.5px solid var(--ink);padding-bottom:14px;margin-bottom:18px}
+.head .eyebrow{font-size:8pt;letter-spacing:.22em;color:var(--purple);font-weight:700;margin:0 0 6px}
+.head .sub{font-size:9.4pt;color:var(--muted);margin:6px 0 0}
+.head .brand{text-align:right;font-size:8.6pt;color:var(--muted);line-height:1.6;flex:none}
+.head .brand strong{display:block;font-size:13pt;color:var(--purple);letter-spacing:-0.02em}
+.note{background:var(--soft);border-left:3px solid var(--purple);padding:10px 13px;font-size:9pt;color:var(--ink2);margin:10px 0 14px}
+.meta{font-size:8.4pt;color:var(--muted);margin-top:2px}
+.kv{display:grid;grid-template-columns:1fr 1fr;gap:4px 18px;font-size:9.4pt;margin:6px 0 12px}
+.kv div{display:flex;gap:8px;border-bottom:1px dotted var(--line);padding:4px 0}
+.kv dt,.kv .k{color:var(--muted);width:78px;flex:none}
+.foot{margin-top:26px;border-top:1px solid var(--line);padding-top:10px;font-size:8.4pt;color:var(--muted);display:flex;justify-content:space-between;gap:16px}
+.page-break{break-before:page;page-break-before:always}
+.tag{display:inline-block;font-size:8pt;font-weight:700;color:var(--purple);background:var(--soft);border:1px solid #DED9F2;border-radius:99px;padding:1px 8px;margin:0 4px 4px 0}
+.print-bar{position:fixed;top:14px;right:18px;font-size:11px}
+.print-bar button{font:inherit;background:var(--purple);color:#fff;border:0;border-radius:99px;padding:7px 14px;cursor:pointer}
+@media print{ .print-bar{display:none} body{padding:0;max-width:none} }
