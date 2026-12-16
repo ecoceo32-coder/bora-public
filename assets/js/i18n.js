@@ -8,6 +8,7 @@
   var DEFAULT = "ko";
   var STORE_KEY = "bora-lang";
   var BASE = "assets/i18n/";
+  var BUILD = "20261216d";
 
   var cache = {};
   var textNodes = [];
@@ -82,7 +83,7 @@
   function load(lang) {
     if (cache[lang]) return Promise.resolve(cache[lang]);
     if (lang === DEFAULT) return Promise.resolve(null);
-    return fetch(BASE + lang + ".json", { cache: "force-cache" })
+    return fetch(BASE + lang + ".json?v=" + BUILD, { cache: "no-cache" })
       .then(function (r) {
         if (!r.ok) throw new Error("i18n " + r.status);
         return r.json();
