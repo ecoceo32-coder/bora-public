@@ -107,7 +107,7 @@
     var org = $("#f-org");
     var subject = "[BORA 공공조달] 도입 상담" + (org && org.value ? " - " + org.value : "");
     var body = fieldPairs().map(function (p) { return p[0] + ": " + p[1]; }).join("\n");
-    return "mailto:ecoceo32@gmail.com?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
+    return "mailto:info@bora.ai.kr?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
   }
   function goThanks() {
     clearTimers();

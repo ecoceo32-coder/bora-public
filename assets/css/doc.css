@@ -26,6 +26,7 @@ th{background:var(--soft);font-weight:700;width:26%}
 .head .eyebrow{font-size:8pt;letter-spacing:.22em;color:var(--purple);font-weight:700;margin:0 0 6px}
 .head .sub{font-size:9.4pt;color:var(--muted);margin:6px 0 0}
 .head .brand{text-align:right;font-size:8.6pt;color:var(--muted);line-height:1.6;flex:none}
+.head .brand .doc-logo{display:block;height:15pt;width:auto;margin:0 0 4px auto}
 .head .brand strong{display:block;font-size:13pt;color:var(--purple);letter-spacing:-0.02em}
 .note{background:var(--soft);border-left:3px solid var(--purple);padding:10px 13px;font-size:9pt;color:var(--ink2);margin:10px 0 14px}
 .meta{font-size:8.4pt;color:var(--muted);margin-top:2px}
