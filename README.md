@@ -10,6 +10,7 @@ GitHub Pages로 배포된다: https://bora.ai.kr/
 - `assets/css/style.css` — 디자인 시스템 (화이트·보라 #5B35F5 라디얼 글로우·Pretendard·필 버튼·번호 그리드)
 - `assets/js/intake.js` — 홈페이지 공용 Google Apps Script 접수 헬퍼
 - `assets/img/photos/*.webp` — 히어로 사진 3장, 설치 사례 사진 12장, 전국 설치 지도 (모두 로컬 저장·최적화)
+- `assets/img/awesomepia-logo.svg` · `favicon.ico` · `apple-touch-icon.png` — 제조사 오썸피아 공식 로고·파비콘(awesomepia.kr/kr에서 받은 파일)
 - `assets/js/i18n.js` + `assets/i18n/{en,ja,zh,vi,id}.json` — 한국어 원문은 HTML, 나머지 5개 언어는 사전으로 전환 (`?lang=`, localStorage 기억)
 - `assets/js/main.js` — 폼 전송·모달·등장 애니메이션
 - `robots.txt` / `sitemap.xml` / `llms.txt` — 검색·AI 크롤러 대응
@@ -25,6 +26,6 @@ GitHub Pages로 배포된다: https://bora.ai.kr/
 
 ## 수정 시
 - 금액·사양은 제조사 공식 카탈로그 기준. 변경 시 `index.html`·`docs/*`·`llms.txt`를 함께 고친다.
-- 공개 페이지에는 전화번호·카카오톡 문의를 넣지 않는다(이메일·폼만).
+- 공개 페이지에는 전화번호·카카오톡 문의를 넣지 않는다(이메일·폼만). 공개 이메일은 `info@bora.ai.kr`(Forward Email 포워딩 → ecoceo32@gmail.com).
 
 커스텀 도메인: `bora.ai.kr` (저장소 루트 `CNAME`, 가비아 DNS — A `@` 4개 + `www` CNAME → `ecoceo32-coder.github.io.`)
