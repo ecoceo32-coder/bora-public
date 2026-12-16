@@ -416,6 +416,11 @@ table{border-collapse:collapse;width:100%}
   .prod-head,.split,.contact-inner,.foot-inner,.compare-note{grid-template-columns:1fr}
   .compare-note{flex-direction:column;align-items:flex-start;gap:14px}
   .table-hint{display:block;font-size:12.4px;color:var(--muted);margin:0 0 10px}
+  /* 모바일에서 표를 옆으로 넘겨도 항목명이 따라오게 */
+  .compare tbody th{position:sticky;left:0;z-index:2;box-shadow:1px 0 0 var(--line)}
+  .compare thead .c-key{position:sticky;left:0;z-index:3;background:var(--soft2)}
+  .compare thead th{background:#fff}
+  .compare thead .c-key{background:var(--soft2)}
   .prod-head{gap:32px}
   .prod-art{order:-1;max-width:420px}
   .specs{grid-template-columns:repeat(2,1fr)}
