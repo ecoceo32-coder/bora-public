@@ -35,4 +35,4 @@ Allow: /
 User-agent: NaverBot
 Allow: /
 
-Sitemap: https://ecoceo32-coder.github.io/bora-public/sitemap.xml
+Sitemap: https://bora.ai.kr/sitemap.xml
