@@ -13,8 +13,13 @@
 - 회사: (주)오썸피아, 2015.03.11 설립, 대표 민문호, 주요 주주 롯데그룹 대홍기획·중소벤처기업진흥공단 외, 본사 서울 강남구 테헤란로98길 28 성연빌딩 301호, 제주·울산 지점, 일본 도쿄·UAE 두바이 거점. 리더십 민문호 CEO·고진석 CTO·서민정 CMO·윤경용 AI연구소장.
 - 운영: 본사 관제센터 원격 모니터링·콘텐츠 배포, 연 2회 정기점검.
 
+## 블로그
+- [블로그 목록](https://bora.ai.kr/blog/): 공공기관 XR 도입 담당자를 위한 도입 가이드
+- [지자체·관광지 XR 체험 콘텐츠 도입 체크리스트: 예산·안전·유지보수 기준 정리](https://bora.ai.kr/blog/xr-experience-tourism-adoption-checklist.html): XR 콘텐츠 도입 순서, 혁신제품 수의계약·시범구매·렌탈 비교, SKY BORA·PLAY BORA 차이와 참고 금액, 설치 장소·안전·개인정보 체크리스트, 유지보수·콘텐츠 운영 기준
+
 ## 페이지
 - [도입 안내 홈](https://bora.ai.kr/): 제품 비교표, 제품 상세, 설치 사례, 회사소개·특허, 공공조달 절차, 예산 참고, FAQ, 1분 상담 폼
+- [블로그](https://bora.ai.kr/blog/): 지자체·관광지 XR 체험 콘텐츠 도입 체크리스트와 도입 가이드
 - [SKY BORA 규격 요약](https://bora.ai.kr/docs/bora-xr-bora-spec.html)
 - [수의계약·시범구매 절차 안내](https://bora.ai.kr/docs/bora-procurement-guide.html)
 - [PLAY BORA 제안 요약](https://bora.ai.kr/docs/bora-play-bora-proposal.html)
