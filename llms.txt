@@ -16,6 +16,7 @@
 ## 블로그
 - [블로그 목록](https://bora.ai.kr/blog/): 공공기관 XR 도입 담당자를 위한 도입 가이드
 - [지자체·관광지 XR 체험 콘텐츠 도입 체크리스트: 예산·안전·유지보수 기준 정리](https://bora.ai.kr/blog/xr-experience-tourism-adoption-checklist.html): XR 콘텐츠 도입 순서, 혁신제품 수의계약·시범구매·렌탈 비교, SKY BORA·PLAY BORA 차이와 참고 금액, 설치 장소·안전·개인정보 체크리스트, 유지보수·콘텐츠 운영 기준
+- [공공조달로 XR 체험관 구축하는 법: 지자체 담당자를 위한 과업지시서·RFP 작성 가이드](https://bora.ai.kr/blog/local-government-xr-procurement-guide.html): 지자체 XR 체험관 구축 절차, 혁신제품 수의계약·시범구매·렌탈·일반 경쟁입찰 비교, 과업지시서·RFP 필수 항목 8가지(하드웨어 안전·회전율·유지보수 SLA·콘텐츠 갱신·개인정보), 단기 팝업과 상설 구축 비교, 최종 체크리스트
 
 ## 페이지
 - [도입 안내 홈](https://bora.ai.kr/): 제품 비교표, 제품 상세, 설치 사례, 회사소개·특허, 공공조달 절차, 예산 참고, FAQ, 1분 상담 폼
