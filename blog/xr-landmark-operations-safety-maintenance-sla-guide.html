@@ -1,0 +1,643 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>관광지·랜드마크 XR 체험 운영 설계: 회차·동선·안전요원·유지보수 SLA 가이드 | BORA 블로그</title>
+<meta name="description" content="관광지·랜드마크에서 XR 체험을 운영할 때 정해야 할 회차 설계와 일일 수용 인원 산정, 대기·체험·퇴장 동선, 안전요원·운영 인력 배치, 유지보수 SLA(장애 대응·정기점검·콘텐츠 갱신·통계), 운영 개시 전 체크리스트를 정리했습니다.">
+<meta name="keywords" content="XR 체험 운영, 관광지 XR 운영, 랜드마크 XR, XR 체험 회차, XR 동선 설계, 안전요원 배치, 유지보수 SLA, XR 유지보수, SKY BORA, PLAY BORA, 플레이 보라, XR 디지털 망원경, BORA, 오썸피아">
+<meta name="author" content="(주)오썸피아">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="canonical" href="https://bora.ai.kr/blog/xr-landmark-operations-safety-maintenance-sla-guide.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="BORA 공공조달 도입 안내">
+<meta property="og:title" content="관광지·랜드마크 XR 체험 운영 설계: 회차·동선·안전요원·유지보수 SLA 가이드">
+<meta property="og:description" content="회차 설계와 수용 인원 산정, 대기·체험·퇴장 동선, 안전요원·운영 인력 배치, 유지보수 SLA까지 관광지·랜드마크 XR 체험 운영 기준을 정리했습니다.">
+<meta property="og:url" content="https://bora.ai.kr/blog/xr-landmark-operations-safety-maintenance-sla-guide.html">
+<meta property="og:image" content="https://bora.ai.kr/assets/img/og-bora.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ko_KR">
+<meta property="article:published_time" content="2026-12-24T11:15:00+09:00">
+<meta property="article:modified_time" content="2026-12-24T11:15:00+09:00">
+<meta property="article:section" content="운영·유지보수 가이드">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="관광지·랜드마크 XR 체험 운영 설계: 회차·동선·안전요원·유지보수 SLA 가이드">
+<meta name="twitter:description" content="회차·동선·안전요원·유지보수 SLA까지, 관광지·랜드마크 XR 체험 운영 설계 기준을 정리했습니다.">
+<meta name="twitter:image" content="https://bora.ai.kr/assets/img/og-bora.jpg">
+<link rel="icon" href="../assets/img/favicon.ico" sizes="48x48">
+<link rel="shortcut icon" href="../assets/img/favicon.ico">
+<link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png" sizes="180x180">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="../assets/css/style.css?v=20261217b">
+<link rel="stylesheet" href="../assets/css/blog.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://bora.ai.kr/blog/xr-landmark-operations-safety-maintenance-sla-guide.html#article",
+      "headline": "관광지·랜드마크 XR 체험 운영 설계: 회차·동선·안전요원·유지보수 SLA 가이드",
+      "description": "관광지·랜드마크에서 XR 체험을 운영할 때 정해야 할 회차 설계와 일일 수용 인원 산정, 대기·체험·퇴장 동선, 안전요원·운영 인력 배치, 유지보수 SLA, 운영 개시 전 체크리스트를 정리한 가이드입니다.",
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://bora.ai.kr/assets/img/og-bora.jpg",
+        "width": 1200,
+        "height": 630
+      },
+      "datePublished": "2026-12-24T11:15:00+09:00",
+      "dateModified": "2026-12-24T11:15:00+09:00",
+      "inLanguage": "ko-KR",
+      "isAccessibleForFree": true,
+      "articleSection": "운영·유지보수 가이드",
+      "keywords": "XR 체험 운영, 관광지 XR 운영, 랜드마크 XR, XR 체험 회차, XR 동선 설계, 안전요원 배치, 유지보수 SLA, XR 유지보수, SKY BORA, PLAY BORA, 플레이 보라, XR 디지털 망원경, BORA, 오썸피아",
+      "author": {
+        "@type": "Organization",
+        "@id": "https://bora.ai.kr/#org",
+        "name": "(주)오썸피아",
+        "url": "https://www.awesomepia.kr/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://bora.ai.kr/#org",
+        "name": "(주)오썸피아",
+        "url": "https://bora.ai.kr/"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://bora.ai.kr/blog/xr-landmark-operations-safety-maintenance-sla-guide.html"
+      },
+      "isPartOf": {
+        "@id": "https://bora.ai.kr/blog/#blog"
+      },
+      "about": [
+        {
+          "@type": "Thing",
+          "name": "관광지·랜드마크 XR 체험 운영"
+        },
+        {
+          "@type": "Thing",
+          "name": "XR 체험 회차·동선 설계"
+        },
+        {
+          "@type": "Thing",
+          "name": "유지보수 SLA"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://bora.ai.kr/blog/xr-landmark-operations-safety-maintenance-sla-guide.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "XR 체험은 하루에 몇 명까지 운영할 수 있나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "체험 1회 소요 시간, 안내·정리 시간, 동시에 이용할 수 있는 인원, 운영 시간에 따라 달라집니다. 예를 들어 PLAY BORA는 1회 3분 체험으로 안내되고, 체험 시간에 안내·정리 시간을 더해 회차 간격을 정한 뒤 피크 시간대를 기준으로 수용 인원을 계산합니다. 실제 인원은 설치 환경과 운영 인력, 콘텐츠에 따라 달라지므로 시범 운영으로 실측해 보정하는 것이 안전합니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "안전요원은 꼭 따로 두어야 하나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "법적 의무 여부와 필요 인원은 시설 유형과 운영 방식에 따라 다르므로 기관의 안전 관리 규정을 확인해야 합니다. 다만 관광지·랜드마크의 XR 체험은 이용자가 기기에 직접 접촉하고 어린이·고령자 이용이 함께 일어나므로, 안내와 질서 유지, 장비 점검, 응급 상황 연락을 맡을 운영 인력을 상시 배치하고 피크 시간대에는 1명 이상 더 두는 방식을 권합니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "유지보수는 어디까지 지원되나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "BORA 공개 안내 기준으로 본사 관제센터에서 원격 모니터링과 콘텐츠 배포를 지원하고 연 2회 정기점검을 진행합니다. PLAY BORA는 사용 통계 리포트와 QR 리포트를 제공합니다. 장애 대응 시간과 창구, 소모품·통신 비용 부담 주체, 콘텐츠 수정·추가 범위는 계약 전에 문서로 확인하는 것이 좋습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "SKY BORA와 PLAY BORA는 운영 방식이 어떻게 다른가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "SKY BORA는 전망대·관광지에서 방문자가 직접 조작하는 XR 디지털 망원경으로, 자유 관람형에 가깝고 LTE 단독 운용과 CMS 원격 관리를 지원합니다. PLAY BORA는 아쿠아리움·테마파크·민속촌·전시관용 AI·XR 체험 키오스크로, 3분 체험·4,000원의 유료 체험과 수익 배분(RS) 모델이 제시되며 QR 리포트와 사용 통계 리포트로 운영 성과를 확인합니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "운영 설계 상담과 자료는 어떻게 요청하나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "상담 폼(bora.ai.kr/#contact)이나 이메일 info@bora.ai.kr로 접수합니다. 설치 예정 장소와 예상 이용 인원, 운영 주체를 알려 주시면 제품 구성과 계약 경로, 참고 금액, 유지보수 조건을 정리해 드립니다."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://bora.ai.kr/blog/xr-landmark-operations-safety-maintenance-sla-guide.html#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "BORA 공공조달 도입 안내",
+          "item": "https://bora.ai.kr/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "블로그",
+          "item": "https://bora.ai.kr/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "관광지·랜드마크 XR 체험 운영 설계: 회차·동선·안전요원·유지보수 SLA 가이드",
+          "item": "https://bora.ai.kr/blog/xr-landmark-operations-safety-maintenance-sla-guide.html"
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body class="blog-page">
+
+<a class="skip" href="#main">본문 바로가기</a>
+
+<header class="site-head" id="top">
+  <div class="wrap head-inner">
+    <a class="brand" href="../" aria-label="BORA 공공조달 도입 안내 홈">
+      <img class="brand-logo" src="../assets/img/awesomepia-logo.svg" alt="AWESOMEPIA" width="232" height="30">
+      <span class="brand-sep" aria-hidden="true"></span>
+      <span class="brand-text">BORA<em>공공조달 도입 안내</em></span>
+    </a>
+    <nav class="head-nav" aria-label="주요 메뉴">
+      <a href="../#benefits">도입 혜택</a>
+      <a href="../#compare">제품 2종</a>
+      <a href="../#cases">설치 사례</a>
+      <a href="../#company">회사소개·특허</a>
+      <a href="../#procurement">공공조달 절차</a>
+      <a href="../#faq">자주 묻는 질문</a>
+      <a href="./" aria-current="page">블로그</a>
+    </nav>
+    <div class="head-tools">
+      <a class="btn btn-solid head-cta" href="../#contact">수의계약·시범구매 문의</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<article class="post">
+  <div class="post-hero">
+    <div class="wrap">
+      <div class="post-col">
+        <p class="post-eyebrow"><a href="./">블로그</a><span aria-hidden="true">/</span>운영·유지보수 가이드</p>
+        <h1 class="post-title">관광지·랜드마크 XR 체험 운영 설계: 회차·동선·안전요원·유지보수 SLA 가이드</h1>
+        <div class="post-meta">
+          <time datetime="2026-12-24">2026년 12월 24일</time>
+          <span>읽는 시간 약 11분</span>
+          <span>(주)오썸피아 BORA 콘텐츠팀</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <div class="post-col">
+
+      <figure class="post-figure">
+        <img src="../assets/img/photos/hero-sky.webp" alt="전망대에서 SKY BORA(XR BORA) 디지털 망원경으로 풍경을 관람하는 방문객" width="666" height="581" fetchpriority="high">
+        <figcaption>XR 체험의 만족도는 장비 성능만큼 회차·동선·안내 인력이 어떻게 설계됐는지에 따라 달라집니다.</figcaption>
+      </figure>
+
+      <div class="post-summary">
+        <h2>핵심 요약</h2>
+        <ul>
+          <li>관광지·랜드마크 XR 체험 운영은 <b>운영 시간과 회차, 동시 체험 인원, 동선, 안내 인력, 유지보수 창구</b>를 설치 전에 함께 정하는 것이 기본입니다.</li>
+          <li>회차 설계는 <b>체험 시간 + 안내·정리 시간</b>으로 회차 간격을 잡고, 피크 시간대를 기준으로 시간당·일일 수용 인원을 계산한 뒤 시범 운영으로 보정합니다.</li>
+          <li>대기·체험·퇴장 동선을 나누고, <b>안내·질서 유지·장비 점검·응급 연락</b>을 맡을 운영 인력을 상시 배치하며 피크에는 인원을 보강합니다.</li>
+          <li>유지보수 SLA에는 <b>장애 대응 창구·시간, 원격 모니터링, 정기점검(연 2회), 콘텐츠 배포·갱신, 통신·소모품, 통계 리포트, 개인정보 처리</b>를 넣습니다.</li>
+        </ul>
+      </div>
+
+      <p class="post-lead">XR 체험 기기를 설치하면 일의 절반은 끝난 것처럼 보입니다. 그런데 실제 운영에서 문제가 생기는 곳은 기기가 아니라 그 주변입니다. 회차가 밀려 대기가 길어지고, 동선이 엇갈려 사고 위험이 생기고, 기기 한 대가 멈췄을 때 누구에게 연락하고 언제 고쳐지는지 아무도 모르는 상황이 대표적입니다. 이 글은 지자체 전망대·관광지·랜드마크와 아쿠아리움·테마파크·민속촌처럼 XR 체험 시설을 운영하려는 담당자가 개소 전에 정리해야 할 회차·동선·안전요원·유지보수 SLA 설계 기준을 안내합니다.</p>
+
+      <nav class="toc" aria-label="글 목차">
+        <h2>이 글에서 다루는 것</h2>
+        <ol>
+          <li><a href="#ops">관광지·랜드마크에서 XR 체험을 운영할 때 먼저 정해야 할 것은 무엇인가요?</a></li>
+          <li><a href="#rotation">회차와 일일 수용 인원은 어떻게 설계하나요?</a></li>
+          <li><a href="#flow">대기·체험·퇴장 동선은 어떻게 나누나요?</a></li>
+          <li><a href="#safety">안전요원과 운영 인력은 어떻게 배치하나요?</a></li>
+          <li><a href="#sla">유지보수 SLA에는 무엇을 넣어야 하나요?</a></li>
+          <li><a href="#checklist">운영 개시 전 최종 체크리스트는 무엇인가요?</a></li>
+        </ol>
+      </nav>
+
+      <div class="post-body">
+
+        <h2 id="ops">관광지·랜드마크에서 XR 체험을 운영할 때 먼저 정해야 할 것은 무엇인가요?</h2>
+        <p>운영 설계는 “누가, 어디서, 어떤 방식으로 체험하는가”를 정하는 일입니다. 제품은 두 가지 유형으로 나뉩니다. 전망대·해안·산책로처럼 조망과 해설이 중심인 장소에는 방문자가 직접 조작하는 <b>SKY BORA(XR 디지털 망원경)</b>가, 아쿠아리움·테마파크·민속촌·전시관처럼 체험과 교육이 중심인 장소에는 <b>PLAY BORA(AI·XR 체험 키오스크)</b>가 맞습니다. 두 제품은 체험 방식이 다르므로 회차와 동선 설계도 달라집니다.</p>
+
+        <div class="table-wrap">
+          <table>
+            <caption>SKY BORA와 PLAY BORA의 운영 방식 비교</caption>
+            <thead>
+              <tr>
+                <th scope="col">구분</th>
+                <th scope="col">SKY BORA (XR 디지털 망원경)</th>
+                <th scope="col">PLAY BORA (AI·XR 체험 키오스크)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">주 이용 장소</th>
+                <td>전망대·관광지·해안·산책로·랜드마크</td>
+                <td>아쿠아리움·테마파크·민속촌·전시관·지자체 체험관</td>
+              </tr>
+              <tr>
+                <th scope="row">체험 방식</th>
+                <td>방문자가 터치 LCD로 직접 조작하는 자유 관람형(15.6인치 터치 LCD, 최대 100배 줌, LIVE·CLEAR·XR·GUEST 모드, 4개 국어 해설)</td>
+                <td>정해진 시간 동안 진행하는 회차형(AI 미션·교육·포토 체험, 3분 체험·4,000원 유료 체험 안내)</td>
+              </tr>
+              <tr>
+                <th scope="row">운영 특징</th>
+                <td>CMS 원격 관리, LTE 단독 운용, 사생활 보호 블러</td>
+                <td>QR 리포트, 지역 맞춤형 콘텐츠, 사용 통계 리포트, 수익 배분(RS) 모델</td>
+              </tr>
+              <tr>
+                <th scope="row">인력 운영 포인트</th>
+                <td>자유 관람형이므로 안내 표지판·정기 순회·장애 확인이 중심</td>
+                <td>회차 안내·대기 질서·체험 시작·종료 안내 등 상시 응대 인력이 필요</td>
+              </tr>
+              <tr>
+                <th scope="row">참고 금액(2026년 12월 안내 기준)</th>
+                <td>기본 구성 제공가 3,520만 원(VAT 별도)</td>
+                <td>공급가 1,650만 원(VAT 포함), 렌탈 24개월 월 848,900원(부가세 환급 후), 렌탈 24~60개월 선택</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="table-note">제품 사양·금액은 (주)오썸피아 BORA 공개 안내(2026년 12월 24일 기준)에 따른 참고 값이며, 확정 금액과 사양은 견적서·규격서로 안내합니다.</p>
+
+        <p>운영 설계는 아래 여섯 항목을 한 장에 적는 것에서 시작합니다. 이 표가 있으면 계약 담당 부서, 예산 부서, 운영 부서가 같은 그림을 보고 논의할 수 있습니다.</p>
+        <ol class="steps">
+          <li><b>운영 시간과 개점·폐점 시간</b><span>관람 시간, 점검 시간, 우천·혹한·폭염 시 운영 여부를 정합니다.</span></li>
+          <li><b>체험 방식과 회차</b><span>자유 관람형인지 회차제인지, 1회 체험 시간과 회차 간격을 정합니다.</span></li>
+          <li><b>동시 체험 인원과 대기 방식</b><span>한 번에 몇 명이 이용하는지, 대기 줄을 어디에 두고 안내하는지 정합니다.</span></li>
+          <li><b>동선</b><span>대기 → 체험 → 퇴장 흐름이 겹치지 않게 공간을 나눕니다.</span></li>
+          <li><b>운영 인력</b><span>안내·질서 유지·장비 점검·응급 연락을 맡을 인원과 배치 시간을 정합니다.</span></li>
+          <li><b>유지보수 창구와 SLA</b><span>장애 시 연락처와 대응 시간, 정기점검, 콘텐츠 갱신, 통계 확인 방법을 문서로 정합니다.</span></li>
+        </ol>
+
+        <h2 id="rotation">회차와 일일 수용 인원은 어떻게 설계하나요?</h2>
+        <p>회차 설계의 기본은 간단합니다. <b>1회 순환 시간 = 체험 시간 + 안내·정리 시간</b>입니다. 예를 들어 PLAY BORA는 1회 3분 체험으로 안내되고 있으므로, 여기에 다음 이용자 안내와 기기 정리 시간을 더해 회차 간격을 잡습니다. 아래 계산은 이해를 돕기 위한 <b>가정 예시</b>이며, 실제 값은 설치 환경과 운영 인력, 콘텐츠에 따라 달라집니다.</p>
+
+        <div class="table-wrap">
+          <table>
+            <caption>회차·수용 인원 산정 예시(가정)</caption>
+            <thead>
+              <tr>
+                <th scope="col">구분</th>
+                <th scope="col">예시 A: 회차형(PLAY BORA)</th>
+                <th scope="col">예시 B: 자유 관람형(SKY BORA)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">1회 순환 시간</th>
+                <td>체험 3분 + 안내·정리 2분 = 5분</td>
+                <td>1인 관람 2분, 대기 사람이 있을 때 순환</td>
+              </tr>
+              <tr>
+                <th scope="row">시간당 회차</th>
+                <td>60분 ÷ 5분 = 최대 12회</td>
+                <td>기기 1대당 시간당 약 20~30회(가정)</td>
+              </tr>
+              <tr>
+                <th scope="row">1회 인원</th>
+                <td>1~2명(동반 포함)</td>
+                <td>1~2명</td>
+              </tr>
+              <tr>
+                <th scope="row">8시간 운영 시 최대 수용</th>
+                <td>약 96~190명(피크 외 시간 제외 전 최대치)</td>
+                <td>대수와 관람 시간에 따라 달라짐</td>
+              </tr>
+              <tr>
+                <th scope="row">보정 방법</th>
+                <td>시범 운영 2주 실측으로 안내·정리 시간 보정</td>
+                <td>피크 시간대 대기 길이와 1인 체류 시간 실측</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="table-note">위 표의 시간·인원은 산정 방법을 설명하기 위한 가정 예시이며, 실제 수용 인원은 설치 장소, 운영 인력, 콘텐츠 길이, 안전 기준에 따라 달라집니다.</p>
+
+        <p>회차를 정할 때 자주 생기는 실수는 <b>체험 시간만 보고 수용 인원을 잡는 것</b>입니다. 실제 운영에서는 안내·정리, 기기 오류 대응, 어린이·고령자 이용 시 추가 시간이 붙습니다. 그래서 피크 시간대 기준으로 목표 인원을 잡되, <b>“시간당 최대치의 70~80% 수준에서 대기를 관리한다”</b>처럼 여유를 두는 편이 안전합니다. 반대로 한산한 시간대에는 대기 없이 바로 체험할 수 있도록 안내 표지와 QR 안내를 활용합니다.</p>
+
+        <div class="callout"><b>설계 순서.</b> ① 피크 시간대와 일일 방문객 수를 확인 → ② 1회 순환 시간을 정함 → ③ 동시 체험 인원을 정함 → ④ 시간당·일일 수용 인원을 계산 → ⑤ 시범 운영으로 실측 보정. 이 순서로 정하면 회차를 늘리거나 줄일 때 근거가 생깁니다.</div>
+
+        <h2 id="flow">대기·체험·퇴장 동선은 어떻게 나누나요?</h2>
+        <p>동선 설계의 목표는 <b>줄이 통행로를 막지 않고, 체험 중인 사람과 다음 사람이 겹치지 않게 하는 것</b>입니다. 전망대·랜드마크처럼 관람로가 좁거나 차량·유모차가 함께 지나는 장소에서는 특히 중요합니다.</p>
+
+        <div class="table-wrap">
+          <table>
+            <caption>구역별 동선 설계 포인트</caption>
+            <thead>
+              <tr>
+                <th scope="col">구역</th>
+                <th scope="col">설계 포인트</th>
+                <th scope="col">확인할 것</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">대기 구역</th>
+                <td>통행로와 겹치지 않는 곳에 줄을 설 자리를 정하고, 예상 대기 시간과 체험 방법을 표지로 안내합니다.</td>
+                <td>대기 인원 수용 폭, 그늘·비 피할 곳, 안내판·QR 접근성</td>
+              </tr>
+              <tr>
+                <th scope="row">안내·접수 구역</th>
+                <td>체험 전 주의사항과 이용 방법을 짧게 안내합니다. 어린이는 보호자 동반 안내를 표시합니다.</td>
+                <td>안내 문구, 다국어 안내 필요 여부, 직원 위치</td>
+              </tr>
+              <tr>
+                <th scope="row">체험 구역</th>
+                <td>기기 앞에 머무는 사람과 지나가는 사람이 겹치지 않게 일정 거리를 둡니다.</td>
+                <td>기기 설치 위치, 휠체어·유모차 접근 동선, 시선을 가리지 않는지</td>
+              </tr>
+              <tr>
+                <th scope="row">퇴장 구역</th>
+                <td>체험이 끝난 사람이 다음 이용자와 부딪히지 않게 나가는 방향을 분리합니다.</td>
+                <td>퇴장 방향 표지, 사진 촬영 공간, 포토 결과 확인 위치</td>
+              </tr>
+              <tr>
+                <th scope="row">비상·우천 시</th>
+                <td>실외 기기의 경우 우천·강풍·폭염·혹한 시 운영 중지 기준과 대피 동선을 정합니다.</td>
+                <td>운영 중지 기준, 대피 안내, 기기 보호 조치</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="table-note">동선과 안전 기준은 시설의 구조, 공간 제약, 기관의 안전 관리 규정에 따라 달라지므로 현장 실사와 관련 부서 검토를 거쳐 확정해야 합니다.</p>
+
+        <p>개인정보가 걱정되는 경우 <b>포토 체험·QR 리포트</b>의 수집 항목과 보관 기간, 동의 절차를 안내 문구에 넣어야 합니다. SKY BORA의 경우 <b>사생활 보호 블러</b> 기능을 안내하고, 렌즈가 주거 공간이나 다른 사람을 비추지 않도록 위치와 각도를 조정합니다.</p>
+
+        <h2 id="safety">안전요원과 운영 인력은 어떻게 배치하나요?</h2>
+        <p>XR 체험의 운영 인력은 “안내만 하는 사람”이 아니라 <b>안내·질서·장비·응급을 함께 맡는 사람</b>으로 봐야 합니다. 아래 역할을 정해 두고, 상시 인원과 피크 보강 인원을 나누어 배치합니다.</p>
+
+        <div class="table-wrap">
+          <table>
+            <caption>운영 인력 역할 분담 예시</caption>
+            <thead>
+              <tr>
+                <th scope="col">역할</th>
+                <th scope="col">주요 업무</th>
+                <th scope="col">배치 기준(예시)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">안내·질서 담당</th>
+                <td>회차 안내, 대기 줄 정리, 체험 방법 설명, 어린이·고령자 보호자 안내</td>
+                <td>운영 시간 상시 1명, 피크 시간대 1명 보강</td>
+              </tr>
+              <tr>
+                <th scope="row">장비 점검 담당</th>
+                <td>개점 전 기기 상태·화면·통신 확인, 소모품 교체, 오류 신고·원격 지원 요청</td>
+                <td>개점 전·폐점 후 점검, 상시 겸임 가능</td>
+              </tr>
+              <tr>
+                <th scope="row">안전 관리 담당</th>
+                <td>기기 고정·모서리·전선 정리, 미끄럼·충돌 위험 확인, 응급 상황 시 연락·대피 안내</td>
+                <td>시설의 안전 관리 규정에 따라 지정</td>
+              </tr>
+              <tr>
+                <th scope="row">운영 책임자</th>
+                <td>운영 중지·재개 판단, 장애·민원 대응, 유지보수 창구 연락, 통계 확인</td>
+                <td>운영 시간 중 연락 가능한 담당자 지정</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="table-note">인원·자격 요건과 배치 기준은 시설 유형과 기관의 안전 관리 규정, 이용자 규모에 따라 달라지므로 해당 부서의 검토를 받아 확정해야 합니다.</p>
+
+        <p>안전 고지에는 <b>체험 전 확인</b>(기기 조작 방법, 보호자 동반, 음식·음료 반입 금지), <b>체험 중 주의</b>(기기에 기대거나 매달리지 않기), <b>이상 시 조치</b>(화면 멈춤·오류가 나면 직원에게 알리기) 세 가지를 짧게 넣습니다. 응급 상황이 생겼을 때는 운영 책임자가 시설의 응급 연락 체계와 비상 대피 동선에 따라 움직이도록 внутрен 절차를 정해 둡니다.</p>
+
+        <h2 id="sla">유지보수 SLA에는 무엇을 넣어야 하나요?</h2>
+        <p>SLA(서비스 수준 협약)는 “고장 나면 고쳐 준다”는 말이 아니라 <b>얼마나 빨리, 어떤 범위로, 누가 비용을 부담하는지</b>를 문서로 정하는 것입니다. BORA 공개 안내 기준으로 본사 관제센터에서 원격 모니터링과 콘텐츠 배포를 지원하고 연 2회 정기점검을 진행합니다. 아래 항목을 계약서·규격서에 적어 두면 운영 중 분쟁을 줄일 수 있습니다.</p>
+
+        <div class="table-wrap">
+          <table>
+            <caption>유지보수 SLA에 담아야 할 항목</caption>
+            <thead>
+              <tr>
+                <th scope="col">항목</th>
+                <th scope="col">정해야 할 내용</th>
+                <th scope="col">확인 질문</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">장애 대응 창구·시간</th>
+                <td>장애 접수 창구(이메일·상담 폼·원격 지원), 접수 후 첫 응답 시간, 현장 출동 기준</td>
+                <td>운영 시간 외 장애는 어떻게 접수하나?</td>
+              </tr>
+              <tr>
+                <th scope="row">원격 모니터링</th>
+                <td>관제센터 원격 모니터링 범위, 원격 조치 가능 항목</td>
+                <td>원격으로 해결되지 않는 장애는 어떻게 처리하나?</td>
+              </tr>
+              <tr>
+                <th scope="row">정기점검</th>
+                <td>점검 횟수(연 2회), 점검 항목, 점검 일정 협의 방식</td>
+                <td>정기점검 결과를 문서로 받을 수 있나?</td>
+              </tr>
+              <tr>
+                <th scope="row">콘텐츠 배포·갱신</th>
+                <td>CMS 원격 관리 범위, 콘텐츠 수정·추가 횟수와 비용 부담, 지역 맞춤형 콘텐츠 반영 절차</td>
+                <td>시즌·행사 때 콘텐츠를 바꾸는 비용은 누가 부담하나?</td>
+              </tr>
+              <tr>
+                <th scope="row">통신·소모품·부품</th>
+                <td>LTE·유선 통신 비용 부담 주체, 소모품·부품 교체 비용과 주기</td>
+                <td>통신 장애 시 복구 기준은 어떻게 되나?</td>
+              </tr>
+              <tr>
+                <th scope="row">운영자 교육·매뉴얼</th>
+                <td>개점·폐점 점검표, 오류 대응 매뉴얼, 운영자 교육 횟수</td>
+                <td>운영자 교체 시 재교육이 가능한가?</td>
+              </tr>
+              <tr>
+                <th scope="row">통계·리포트</th>
+                <td>사용 통계 리포트·QR 리포트 제공 범위, 확인 주기</td>
+                <td>이용자 수·체험 결과를 어떻게 확인하나?</td>
+              </tr>
+              <tr>
+                <th scope="row">개인정보·보안</th>
+                <td>포토·QR 리포트의 수집 항목, 보관 기간, 파기 방법, 접근 권한</td>
+                <td>수집한 데이터는 어디에 얼마나 보관하나?</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="table-note">지원 범위와 비용 부담은 계약 조건에 따라 달라집니다. 실제 SLA는 견적서·계약서에서 확인하고 문서로 남겨 주세요.</p>
+
+        <p>SLA를 협의할 때는 <b>“평균 응답 시간”보다 “운영 중 기기가 멈췄을 때의 절차”</b>를 구체적으로 정하는 것이 실용적입니다. 예를 들어 “1차로 원격 지원을 요청하고, 원격 조치가 어려우면 현장 점검 일정을 정한다”는 흐름과 각 단계의 연락 창구를 문서에 적어 둡니다. 운영 성과는 PLAY BORA의 <b>사용 통계·QR 리포트</b>처럼 제공되는 자료를 기준으로 월별·분기별로 확인합니다.</p>
+
+        <div class="callout callout--info"><b>설치 사례에서 참고할 점.</b> BORA는 공개 자료 기준 전국 47개소 이상에 설치되어 연간 이용자 1,000만 명 이상이 이용한 것으로 안내됩니다. 인천 청라하늘대교 주탑전망대(2026년 5월 2대), 울산 울주군 반구대암각화(2026년 7월 4대), 롯데월드타워 아쿠아리움(2025년 2대), SEA LIFE 코엑스 아쿠아리움(2026년 2월 2대), 한국민속촌×SK플래닛 협업 사례가 대표적입니다. 도입을 검토할 때는 같은 유형의 설치 사례에서 운영 시간·회차·인력 배치를 문의해 보는 것이 좋습니다.</div>
+
+        <h2 id="checklist">운영 개시 전 최종 체크리스트는 무엇인가요?</h2>
+        <p>개소 전에 아래 열 가지를 확인해 보면 빠진 항목을 줄일 수 있습니다.</p>
+
+        <div class="checklist">
+          <h3>XR 체험 운영 개시 전 최종 점검 10가지</h3>
+          <ul>
+            <li>운영 시간·개점·폐점·우천 시 운영 기준을 정했다</li>
+            <li>체험 방식(자유 관람형·회차제)과 1회 순환 시간을 정했다</li>
+            <li>피크 시간대 기준 시간당·일일 수용 인원을 계산하고 여유를 두었다</li>
+            <li>대기·안내·체험·퇴장 동선을 구역별로 나눴다</li>
+            <li>휠체어·유아차·어린이·고령자 접근성과 보호자 동반 안내를 확인했다</li>
+            <li>안내·질서·장비 점검·응급 연락 역할과 인원을 지정했다</li>
+            <li>기기 고정·전선·미끄럼·충돌 등 안전 점검 항목을 표로 만들었다</li>
+            <li>장애 대응 창구·응답 시간·정기점검·콘텐츠 갱신·비용 부담을 문서로 확인했다</li>
+            <li>포토·QR 리포트의 개인정보 수집·보관·파기와 동의 절차를 정했다</li>
+            <li>사용 통계·리포트로 월별 성과를 확인하는 절차를 정했다</li>
+          </ul>
+        </div>
+
+        <div class="post-cta">
+          <h2>우리 시설에 맞는 운영 설계부터 정리해 드립니다</h2>
+          <p>설치 예정 장소와 예상 이용 인원, 운영 주체를 알려 주시면 맞는 제품과 회차·동선·유지보수 조건, 참고 금액을 정리해 드립니다. 상담은 상담 폼과 이메일로 접수합니다.</p>
+          <div class="post-cta__btns">
+            <a class="btn btn-solid" href="../#contact">1분 상담 신청</a>
+            <a class="btn btn-ghost" href="mailto:info@bora.ai.kr">이메일 문의</a>
+            <a class="btn btn-ghost" href="../docs/bora-procurement-guide.html">수의계약·시범구매 절차 안내</a>
+          </div>
+        </div>
+
+      </div>
+
+      <section class="post-faq" id="faq" aria-labelledby="faq-title">
+        <h2 id="faq-title">자주 묻는 질문</h2>
+        <details>
+          <summary>XR 체험은 하루에 몇 명까지 운영할 수 있나요?</summary>
+          <div class="answer">체험 1회 소요 시간, 안내·정리 시간, 동시에 이용할 수 있는 인원, 운영 시간에 따라 달라집니다. 예를 들어 PLAY BORA는 1회 3분 체험으로 안내되고, 체험 시간에 안내·정리 시간을 더해 회차 간격을 정한 뒤 피크 시간대를 기준으로 수용 인원을 계산합니다. 실제 인원은 설치 환경과 운영 인력, 콘텐츠에 따라 달라지므로 시범 운영으로 실측해 보정하는 것이 안전합니다.</div>
+        </details>
+        <details>
+          <summary>안전요원은 꼭 따로 두어야 하나요?</summary>
+          <div class="answer">법적 의무 여부와 필요 인원은 시설 유형과 운영 방식에 따라 다르므로 기관의 안전 관리 규정을 확인해야 합니다. 다만 관광지·랜드마크의 XR 체험은 이용자가 기기에 직접 접촉하고 어린이·고령자 이용이 함께 일어나므로, 안내와 질서 유지, 장비 점검, 응급 상황 연락을 맡을 운영 인력을 상시 배치하고 피크 시간대에는 1명 이상 더 두는 방식을 권합니다.</div>
+        </details>
+        <details>
+          <summary>유지보수는 어디까지 지원되나요?</summary>
+          <div class="answer">BORA 공개 안내 기준으로 본사 관제센터에서 원격 모니터링과 콘텐츠 배포를 지원하고 연 2회 정기점검을 진행합니다. PLAY BORA는 사용 통계 리포트와 QR 리포트를 제공합니다. 장애 대응 시간과 창구, 소모품·통신 비용 부담 주체, 콘텐츠 수정·추가 범위는 계약 전에 문서로 확인하는 것이 좋습니다.</div>
+        </details>
+        <details>
+          <summary>SKY BORA와 PLAY BORA는 운영 방식이 어떻게 다른가요?</summary>
+          <div class="answer">SKY BORA는 전망대·관광지에서 방문자가 직접 조작하는 XR 디지털 망원경으로, 자유 관람형에 가깝고 LTE 단독 운용과 CMS 원격 관리를 지원합니다. PLAY BORA는 아쿠아리움·테마파크·민속촌·전시관용 AI·XR 체험 키오스크로, 3분 체험·4,000원의 유료 체험과 수익 배분(RS) 모델이 제시되며 QR 리포트와 사용 통계 리포트로 운영 성과를 확인합니다.</div>
+        </details>
+        <details>
+          <summary>운영 설계 상담과 자료는 어떻게 요청하나요?</summary>
+          <div class="answer">상담 폼(<a href="../#contact">bora.ai.kr/#contact</a>)이나 이메일 <a href="mailto:info@bora.ai.kr">info@bora.ai.kr</a>로 접수합니다. 설치 예정 장소와 예상 이용 인원, 운영 주체를 알려 주시면 제품 구성과 계약 경로, 참고 금액, 유지보수 조건을 정리해 드립니다.</div>
+        </details>
+      </section>
+
+      <div class="post-source">
+        <b>이 글의 기준</b>
+        <ul>
+          <li>(주)오썸피아 BORA 공공조달 도입 안내의 공개 제품 정보(2026년 12월 24일 기준): SKY BORA·PLAY BORA 사양과 운영 방식, 인증, 설치 사례, 참고 금액, 유지보수 지원 범위.</li>
+          <li>참고 금액(SKY BORA 3,520만 원 VAT 별도, PLAY BORA 1,650만 원 VAT 포함, 렌탈 24개월 월 848,900원 부가세 환급 후)은 안내 기준이며, 확정 금액과 사양은 견적서·규격서로 안내합니다.</li>
+          <li>회차·수용 인원·인력 배치 예시는 설계 방법을 설명하기 위한 가정이며, 실제 운영 기준은 설치 환경, 운영 인력, 기관의 안전 관리 규정에 따라 달라집니다.</li>
+          <li>안전·개인정보·노무 관련 내용은 일반적인 유의사항이며 법률 자문이 아닙니다. 운영 전 관련 부서와 전문가의 확인을 거쳐 정하시기 바랍니다.</li>
+          <li>작성: (주)오썸피아 BORA 콘텐츠팀, 2026년 12월 24일.</li>
+        </ul>
+      </div>
+
+      <nav class="post-nav" aria-label="글 이동">
+        <a href="./">블로그 목록으로</a>
+        <a href="../">BORA 공공조달 도입 안내 홈으로</a>
+      </nav>
+
+    </div>
+  </div>
+</article>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap foot-inner">
+    <div class="foot-brand">
+      <img class="foot-logo" src="../assets/img/awesomepia-logo.svg" alt="AWESOMEPIA" width="360" height="47" loading="lazy">
+      <span class="brand-text">BORA<em>공공조달 도입 안내</em></span>
+      <p>조달청 혁신제품 · 중소벤처기업부 시범구매제품으로 지정된 XR 플랫폼 BORA 2종의 공공기관 도입 상담 페이지입니다.</p>
+    </div>
+    <div class="foot-info">
+      <dl>
+        <div><dt>명의</dt><dd>(주)오썸피아</dd></div>
+        <div><dt>도입 문의</dt><dd><a href="mailto:info@bora.ai.kr">info@bora.ai.kr</a></dd></div>
+      </dl>
+      <p class="foot-legal"><button class="link-btn" data-modal-open="#privacy-modal" type="button">개인정보 처리방침</button></p>
+      <p class="foot-copy">© 2026 BORA 공공조달 도입 안내. 제품 이미지와 사양은 제조사 자료를 기준으로 작성했습니다.</p>
+    </div>
+  </div>
+</footer>
+
+<div class="modal" hidden id="privacy-modal">
+  <div class="modal-backdrop" data-close></div>
+  <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="privacy-title">
+    <div class="modal-head">
+      <h3 id="privacy-title">개인정보 수집·이용 동의</h3>
+      <button class="modal-close" type="button" aria-label="닫기" data-close>×</button>
+    </div>
+    <div class="modal-content">
+      <h4>수집 항목</h4>
+      <p>기관명, 부서·담당자 성명, 이메일 주소, 관심 제품, (선택) 문의 내용</p>
+      <h4>수집 목적</h4>
+      <p>제품 규격서·도입 자료 발송, 도입 상담 및 견적 안내, 계약 절차 안내</p>
+      <h4>보유 기간</h4>
+      <p>상담 종료 후 6개월까지 보관하며 이후 파기합니다. 관련 법령에 따라 보존이 필요한 경우 해당 기간 동안 보관합니다.</p>
+      <h4>동의 거부 권리</h4>
+      <p>동의를 거부하실 수 있으며, 이 경우 상담 접수가 제한됩니다. 대신 아래 이메일로 직접 문의하실 수 있습니다.</p>
+      <h4>제3자 제공</h4>
+      <p>수집한 정보는 상담 목적 외로 사용하지 않으며, 기술 검토가 필요한 경우 담당자 확인 후 최소 항목만 이용합니다.</p>
+      <p class="modal-small">개인정보 관련 문의: info@bora.ai.kr</p>
+    </div>
+    <div class="modal-foot"><button class="btn btn-outline" type="button" data-close>확인</button></div>
+  </div>
+</div>
+
+<script>
+(function () {
+  var modal = document.getElementById("privacy-modal");
+  if (!modal) return;
+  var lastFocus = null;
+  function openModal() {
+    lastFocus = document.activeElement;
+    modal.hidden = false;
+    document.body.style.overflow = "hidden";
+    var btn = modal.querySelector(".modal-close");
+    if (btn) btn.focus();
+  }
+  function closeModal() {
+    modal.hidden = true;
+    document.body.style.overflow = "";
+    if (lastFocus && lastFocus.focus) lastFocus.focus();
+  }
+  document.addEventListener("click", function (e) {
+    var opener = e.target.closest && e.target.closest("[data-modal-open]");
+    if (opener) { openModal(); return; }
+    var closer = e.target.closest && e.target.closest("[data-close]");
+    if (closer) closeModal();
+  });
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape" && !modal.hidden) closeModal();
+  });
+})();
+</script>
+
+</body>
+</html>

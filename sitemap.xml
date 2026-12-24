@@ -8,7 +8,13 @@
   </url>
   <url>
     <loc>https://bora.ai.kr/blog/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://bora.ai.kr/blog/xr-landmark-operations-safety-maintenance-sla-guide.html</loc>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
