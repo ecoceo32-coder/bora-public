@@ -18,6 +18,7 @@
 - [지자체·관광지 XR 체험 콘텐츠 도입 체크리스트: 예산·안전·유지보수 기준 정리](https://bora.ai.kr/blog/xr-experience-tourism-adoption-checklist.html): XR 콘텐츠 도입 순서, 혁신제품 수의계약·시범구매·렌탈 비교, SKY BORA·PLAY BORA 차이와 참고 금액, 설치 장소·안전·개인정보 체크리스트, 유지보수·콘텐츠 운영 기준
 - [공공조달로 XR 체험관 구축하는 법: 지자체 담당자를 위한 과업지시서·RFP 작성 가이드](https://bora.ai.kr/blog/local-government-xr-procurement-guide.html): 지자체 XR 체험관 구축 절차, 혁신제품 수의계약·시범구매·렌탈·일반 경쟁입찰 비교, 과업지시서·RFP 필수 항목 8가지(하드웨어 안전·회전율·유지보수 SLA·콘텐츠 갱신·개인정보), 단기 팝업과 상설 구축 비교, 최종 체크리스트
 - [관광지·랜드마크 XR 체험 운영 설계: 회차·동선·안전요원·유지보수 SLA 가이드](https://bora.ai.kr/blog/xr-landmark-operations-safety-maintenance-sla-guide.html): SKY BORA·PLAY BORA 운영 방식 비교, 회차·일일 수용 인원 산정 예시, 대기·안내·체험·퇴장 동선 설계, 안전요원·운영 인력 역할 분담, 유지보수 SLA(장애 대응·원격 모니터링·정기점검 연 2회·콘텐츠 갱신·통신·통계·개인정보) 항목, 운영 개시 전 체크리스트
+- [야간관광·지역축제·문화유산 공간 XR 체험 설계: 조도·날씨·비상대피·소음·배리어프리와 성과 지표 가이드](https://bora.ai.kr/blog/night-festival-heritage-xr-design-accessibility-guide.html): 일반 실내 전시와 야간·축제·문화유산 공간의 운영 조건 비교, 조도·날씨·소음 현장 점검표, 비상대피·안전 동선 설계, 배리어프리 항목별 기준, 성과 지표(체류시간·재방문·민원·이용 건수·대기시간·만족도)와 해석 주의, 최종 체크리스트
 
 ## 페이지
 - [도입 안내 홈](https://bora.ai.kr/): 제품 비교표, 제품 상세, 설치 사례, 회사소개·특허, 공공조달 절차, 예산 참고, FAQ, 1분 상담 폼
