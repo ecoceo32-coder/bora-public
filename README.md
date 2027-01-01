@@ -17,6 +17,18 @@ GitHub Pages로 배포된다: https://bora.ai.kr/
 - `assets/js/main.js` — 폼 전송·모달·등장 애니메이션
 - `robots.txt` / `sitemap.xml` / `llms.txt` — 검색·AI 크롤러 대응
 
+## 사진 화질 개선 · 출처 (2027-01-01)
+
+`region-*.webp`·`case-cheongna.webp`·`case-bangudae.webp` 등 10~320px 저화질 카드 사진을 고화질로 교체·업스케일했다.
+
+- `case-cheongna.webp` — (주)오썸피아 회사소개서(2026.10.02) 7페이지 삽입 사진(666×581)에서 16:9로 잘라 사용. 인천 청라하늘대교 주탑전망대에서 SKY BORA를 시연하는 모습.
+- `region-incheon.webp` — 오썸피아 공식 `bora-cheongna-thumb`(1280×720, `awesomepia.kr/_next/static/media/`)에서 문구를 뺀 영역만 16:10으로 잘라 사용. 청라하늘대교 야경.
+- `case-bangudae.webp` — Wikimedia Commons `울주 대곡리 반구대 암각화.jpg`(국가유산청 Korea Heritage Service, CC BY-SA 4.0, 원본 4000×2670) 16:9 크롭·리사이즈. https://commons.wikimedia.org/wiki/File:%EC%9A%B8%EC%A3%BC_%EB%8C%80%EA%B3%A1%EB%A6%AC_%EB%B0%98%EA%B5%AC%EB%8C%80_%EC%95%94%EA%B0%81%ED%99%94.jpg
+- `region-ulsan.webp` — 오썸피아 공식 `about_page/work-with-us/bangudae.webp`(860×518). 반구대 암각화에 설치된 SKY BORA를 외국 전문가들이 관람하는 실제 사진.
+- `region-gyeongbuk.webp` — Wikimedia Commons `Wolsong (04790183).jpg`(IAEA Imagebank, Public domain, 원본 2822×2027) 16:10 크롭·리사이즈. https://commons.wikimedia.org/wiki/File:Wolsong_(04790183).jpg
+- `region-daegu`·`region-gangwon`·`region-chungnam`·`region-gyeongnam`·`region-ulleungdo`·`region-jeonbuk` — SKY BORA 실물 설치 사진 원본(126~186px)을 Swin2SR real-world x4(ONNX)로 4배 업스케일 후 WebP q90으로 저장.
+- `region-seoul`(370×228)·`region-gyeonggi`/`case-gyeonggi`(331×228)·`region-busan`(265×228)은 이미 표시 크기(265px) 이상이라 그대로 두었다.
+
 ## 상담 폼
 - 공용 웹앱: GCP `homepage-intake` (site 값 `BORA 공공조달`, form 값 `도입·수의계약 상담`)
 - 접수는 통합 시트 `홈페이지_통합_접수_DB`에 적립되고, 관리자·신청자에게 한글 확인 메일이 발송된다.

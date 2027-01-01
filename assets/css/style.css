@@ -344,7 +344,7 @@ table{border-collapse:collapse;width:100%}
 .case-featured .case-photo{aspect-ratio:2/1}
 .case-featured .case-photo img{object-position:50% 40%}
 .case-photo{margin:0;overflow:hidden;background:var(--soft);aspect-ratio:3/2}
-.case-photo img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 45%;transition:transform .6s ease}
+.case-photo img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 45%;image-rendering:auto;transition:transform .6s ease}
 .case:hover .case-photo img{transform:scale(1.045)}
 .case figcaption{padding:17px 19px 20px;display:flex;flex-direction:column;flex:1}
 .case-tag{display:block;font-size:11.2px;font-weight:700;letter-spacing:.08em;color:var(--purple);margin-bottom:8px}
@@ -477,7 +477,7 @@ table{border-collapse:collapse;width:100%}
 .latest-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin:0 0 56px}
 .latest-card{display:flex;flex-direction:column;margin:0;background:#fff;border:1px solid var(--line);border-radius:var(--r-m);overflow:hidden;box-shadow:var(--shadow-s)}
 .lc-photo{margin:0;aspect-ratio:16/9;overflow:hidden;background:var(--soft)}
-.lc-photo img{display:block;width:100%;height:100%;object-fit:cover}
+.lc-photo img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 45%;image-rendering:auto}
 .lc-body{padding:18px 20px 20px}
 .lc-body .case-tag{margin-bottom:6px}
 .lc-body strong{display:block;font-size:16.5px;letter-spacing:-.025em;margin-bottom:6px;line-height:1.35}
@@ -547,7 +547,7 @@ table{border-collapse:collapse;width:100%}
 /* ---------- region strip ---------- */
 .region-strip{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:18px 0 34px}
 .region-strip figure{margin:0;background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
-.region-strip img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;background:var(--soft)}
+.region-strip img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;object-position:50% 50%;background:var(--soft);image-rendering:auto}
 .region-strip figcaption{padding:8px 10px 10px;font-size:11.4px;color:var(--muted);line-height:1.5}
 .region-strip figcaption strong{display:block;font-size:12.6px;color:var(--ink);margin-bottom:2px}
 
