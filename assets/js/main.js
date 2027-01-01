@@ -58,6 +58,22 @@
     if (e.key === "Escape" && modal && !modal.hidden) closeModal();
   });
 
+  /* ---------- 좌상단 로고: 홈에서는 맨 위로, 하위 페이지에서는 홈(/)으로 ---------- */
+  /* 로고는 href="/" 이라 하위 페이지에서는 그대로 이동하고, 홈에서만 새로고침 없이
+     맨 위로 부드럽게 올라간다. (스크롤 내린 상태에서도 항상 동작) */
+  document.addEventListener("click", function (e) {
+    var brand = e.target.closest && e.target.closest("a.brand");
+    if (!brand) return;
+    if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+    if (!/^\/(index\.html)?$/.test(window.location.pathname)) return;
+    e.preventDefault();
+    if (window.location.hash) {
+      try { history.replaceState(null, "", window.location.pathname + window.location.search); } catch (err) {}
+    }
+    var smooth = !(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches);
+    window.scrollTo({ top: 0, behavior: smooth ? "smooth" : "auto" });
+  });
+
   /* ---------- 상담 폼 ---------- */
   var form = $("#apply-form");
   if (!form) return;
