@@ -21,8 +21,9 @@ GitHub Pages로 배포된다: https://bora.ai.kr/
 
 `region-*.webp`·`case-cheongna.webp`·`case-bangudae.webp` 등 10~320px 저화질 카드 사진을 고화질로 교체·업스케일했다.
 
-- `case-cheongna.webp` — (주)오썸피아 회사소개서(2026.10.02) 7페이지 삽입 사진(666×581)에서 16:9로 잘라 사용. 인천 청라하늘대교 주탑전망대에서 SKY BORA를 시연하는 모습.
-- `region-incheon.webp` — 오썸피아 공식 `bora-cheongna-thumb`(1280×720, `awesomepia.kr/_next/static/media/`)에서 문구를 뺀 영역만 16:10으로 잘라 사용. 청라하늘대교 야경.
+- `case-cheongna.webp` — 오썸피아 공식 `bora-cheongna-thumb`(1280×720, `awesomepia.kr/_next/static/media/`)에서 문구를 뺀 영역만 16:9로 잘라 사용. 청라하늘대교 야경(히어로의 `hero-sky.webp`와 같은 사진이 반복되지 않도록 카드에는 야경을 사용).
+- `case-cheongna-gwr.webp` — 기존 청라하늘대교 전망대(기네스북 공식 등재) 저화질 사진(212×165)을 Swin2SR x4로 업스케일 후 3:2 크롭. 사례 갤러리 카드에만 사용.
+- `region-incheon.webp` — 위 `bora-cheongna-thumb`에서 문구를 뺀 16:10 크롭. 지역 설치 현장 카드. (히어로 `hero-sky.webp`의 원본은 (주)오썸피아 회사소개서 7페이지의 청라하늘대교 전망대 시연 사진 666×581이며 변경하지 않음)
 - `case-bangudae.webp` — Wikimedia Commons `울주 대곡리 반구대 암각화.jpg`(국가유산청 Korea Heritage Service, CC BY-SA 4.0, 원본 4000×2670) 16:9 크롭·리사이즈. https://commons.wikimedia.org/wiki/File:%EC%9A%B8%EC%A3%BC_%EB%8C%80%EA%B3%A1%EB%A6%AC_%EB%B0%98%EA%B5%AC%EB%8C%80_%EC%95%94%EA%B0%81%ED%99%94.jpg
 - `region-ulsan.webp` — 오썸피아 공식 `about_page/work-with-us/bangudae.webp`(860×518). 반구대 암각화에 설치된 SKY BORA를 외국 전문가들이 관람하는 실제 사진.
 - `region-gyeongbuk.webp` — Wikimedia Commons `Wolsong (04790183).jpg`(IAEA Imagebank, Public domain, 원본 2822×2027) 16:10 크롭·리사이즈. https://commons.wikimedia.org/wiki/File:Wolsong_(04790183).jpg
