@@ -8,7 +8,7 @@
   var DEFAULT = "ko";
   var STORE_KEY = "bora-lang";
   var BASE = "assets/i18n/";
-  var BUILD = "20261217a";
+  var BUILD = "20270102a";
 
   var cache = {};
   var textNodes = [];
